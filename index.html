@@ -1,0 +1,1931 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="assets/images/logo.webp" />
+    <title>Ilmaa's Elegance</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Hind+Siliguri:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <button class="burger" aria-label="Menu">☰</button
+        ><a class="logo" href="#"
+          ><img src="assets/images/logo.webp" alt="logo" /><span>Ilmaa's Elegance</span></a
+        ><label class="sb"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M16.5 16.5 21 21" /></svg
+          ><input id="q" placeholder="Product বা brand খুঁজুন" aria-label="Search"
+        /></label>
+        <div class="pbs">
+          <a class="btn hdb" href="tel:01742037383" title="অর্ডার: 01742-037383">Home Delivery</a>
+        </div>
+        <button class="hw" id="hw" aria-label="Wishlist">♥ <span id="wc">0</span></button
+        ><button class="btn fab" id="openbag">Bag (<span id="count">0</span>)</button>
+      </div>
+      <nav>
+        <ul>
+          <li>
+            <button class="top">Make UP</button>
+            <div class="drop">
+              <a href="#shop" data-cat="Eyes" class="">Eyes</a
+              ><a href="#shop" data-cat="Face" class="">Face</a
+              ><a href="#shop" data-cat="Lips" class="">Lips</a
+              ><a href="#shop" data-cat="Nails" class="">Nails</a>
+            </div>
+          </li>
+          <li>
+            <button class="top">Skin Care</button>
+            <div class="drop wide">
+              <a href="#shop" data-cat="Cleansing Milk" class="">Cleansing Milk</a
+              ><a href="#shop" data-cat="Essence" class="">Essence</a
+              ><a href="#shop" data-cat="Face Cleanser" class="">Face Cleanser</a
+              ><a href="#shop" data-cat="Facewash" class="">Facewash</a
+              ><a href="#shop" data-cat="Foam Cleanser" class="">Foam Cleanser</a
+              ><a href="#shop" data-cat="Makeup Remover" class="">Makeup Remover</a
+              ><a href="#shop" data-cat="Mask" class="">Mask</a
+              ><a href="#shop" data-cat="Moisturizer" class="">Moisturizer</a
+              ><a href="#shop" data-cat="Anti-Aging Cream" class="sub">Anti-Aging Cream</a
+              ><a href="#shop" data-cat="Day Cream" class="sub">Day Cream</a
+              ><a href="#shop" data-cat="Night Cream" class="sub">Night Cream</a
+              ><a href="#shop" data-cat="Body Lotion" class="sub">Body Lotion</a
+              ><a href="#shop" data-cat="Pimple Patch" class="">Pimple Patch</a
+              ><a href="#shop" data-cat="Scrub" class="">Scrub</a
+              ><a href="#shop" data-cat="Serum" class="">Serum</a
+              ><a href="#shop" data-cat="Skin Care Kit" class="">Skin Care Kit</a
+              ><a href="#shop" data-cat="Soap" class="">Soap</a
+              ><a href="#shop" data-cat="Sunscreen" class="">Sunscreen</a
+              ><a href="#shop" data-cat="Toner" class="">Toner</a
+              ><a href="#shop" data-cat="Soothing Gel" class="">Soothing Gel</a
+              ><a href="#shop" data-cat="Others" class="">Others</a>
+            </div>
+          </li>
+          <li>
+            <button class="top">Hair Care</button>
+            <div class="drop">
+              <a href="#shop" data-cat="Hair Mask" class="">Hair Mask</a
+              ><a href="#shop" data-cat="Hair Oil" class="">Hair Oil</a>
+            </div>
+          </li>
+          <li>
+            <button class="top">Personal Care</button>
+            <div class="drop">
+              <a href="#shop" data-cat="Shower Gel" class="">Shower Gel</a
+              ><a href="#shop" data-cat="Accessories" class="">Accessories</a
+              ><a href="#shop" data-cat="Air Freshener" class="">Air Freshener</a>
+            </div>
+          </li>
+          <li>
+            <button class="top">Fragrance</button>
+            <div class="drop">
+              <a href="#shop" data-cat="Body Spray" class="">Body Spray</a
+              ><a href="#shop" data-cat="Men" class="sub">Men</a
+              ><a href="#shop" data-cat="Unisex" class="sub">Unisex</a
+              ><a href="#shop" data-cat="Women" class="sub">Women</a>
+            </div>
+          </li>
+          <li>
+            <button class="top">Mom & Baby</button>
+            <div class="drop">
+              <a href="#shop" data-cat="Baby Cream" class="">Baby Cream</a
+              ><a href="#shop" data-cat="Baby Oil" class="">Baby Oil</a>
+            </div>
+          </li>
+          <li>
+            <button class="top">Hygiene</button>
+            <div class="drop">
+              <a href="#shop" data-cat="Feminine Hygiene" class="">Feminine Hygiene</a
+              ><a href="#shop" data-cat="Handwash" class="">Handwash</a>
+            </div>
+          </li>
+          <li><a href="#offer">Offer</a></li>
+          <li><a href="#brands">Brands</a></li>
+        </ul>
+      </nav>
+    </header>
+    <aside id="menu">
+      <button class="x" aria-label="Close">✕</button>
+      <h3>Categories</h3>
+      <details>
+        <summary>Make UP</summary>
+        <a href="#shop" data-cat="Eyes" class="">Eyes</a><a href="#shop" data-cat="Face" class="">Face</a
+        ><a href="#shop" data-cat="Lips" class="">Lips</a><a href="#shop" data-cat="Nails" class="">Nails</a>
+      </details>
+      <details>
+        <summary>Skin Care</summary>
+        <a href="#shop" data-cat="Cleansing Milk" class="">Cleansing Milk</a
+        ><a href="#shop" data-cat="Essence" class="">Essence</a
+        ><a href="#shop" data-cat="Face Cleanser" class="">Face Cleanser</a
+        ><a href="#shop" data-cat="Facewash" class="">Facewash</a
+        ><a href="#shop" data-cat="Foam Cleanser" class="">Foam Cleanser</a
+        ><a href="#shop" data-cat="Makeup Remover" class="">Makeup Remover</a
+        ><a href="#shop" data-cat="Mask" class="">Mask</a
+        ><a href="#shop" data-cat="Moisturizer" class="">Moisturizer</a
+        ><a href="#shop" data-cat="Anti-Aging Cream" class="sub">Anti-Aging Cream</a
+        ><a href="#shop" data-cat="Day Cream" class="sub">Day Cream</a
+        ><a href="#shop" data-cat="Night Cream" class="sub">Night Cream</a
+        ><a href="#shop" data-cat="Body Lotion" class="sub">Body Lotion</a
+        ><a href="#shop" data-cat="Pimple Patch" class="">Pimple Patch</a
+        ><a href="#shop" data-cat="Scrub" class="">Scrub</a><a href="#shop" data-cat="Serum" class="">Serum</a
+        ><a href="#shop" data-cat="Skin Care Kit" class="">Skin Care Kit</a
+        ><a href="#shop" data-cat="Soap" class="">Soap</a
+        ><a href="#shop" data-cat="Sunscreen" class="">Sunscreen</a
+        ><a href="#shop" data-cat="Toner" class="">Toner</a
+        ><a href="#shop" data-cat="Soothing Gel" class="">Soothing Gel</a
+        ><a href="#shop" data-cat="Others" class="">Others</a>
+      </details>
+      <details>
+        <summary>Hair Care</summary>
+        <a href="#shop" data-cat="Hair Mask" class="">Hair Mask</a
+        ><a href="#shop" data-cat="Hair Oil" class="">Hair Oil</a>
+      </details>
+      <details>
+        <summary>Personal Care</summary>
+        <a href="#shop" data-cat="Shower Gel" class="">Shower Gel</a
+        ><a href="#shop" data-cat="Accessories" class="">Accessories</a
+        ><a href="#shop" data-cat="Air Freshener" class="">Air Freshener</a>
+      </details>
+      <details>
+        <summary>Fragrance</summary>
+        <a href="#shop" data-cat="Body Spray" class="">Body Spray</a
+        ><a href="#shop" data-cat="Men" class="sub">Men</a
+        ><a href="#shop" data-cat="Unisex" class="sub">Unisex</a
+        ><a href="#shop" data-cat="Women" class="sub">Women</a>
+      </details>
+      <details>
+        <summary>Mom & Baby</summary>
+        <a href="#shop" data-cat="Baby Cream" class="">Baby Cream</a
+        ><a href="#shop" data-cat="Baby Oil" class="">Baby Oil</a>
+      </details>
+      <details>
+        <summary>Hygiene</summary>
+        <a href="#shop" data-cat="Feminine Hygiene" class="">Feminine Hygiene</a
+        ><a href="#shop" data-cat="Handwash" class="">Handwash</a>
+      </details>
+      <p><a href="#offer">Offer</a> · <a href="#brands">Brands</a> · <a href="#blog">Blog</a></p>
+    </aside>
+    <div class="hero">
+      <div class="track">
+        <div class="slide">
+          <img src="assets/images/banners/hero-1.webp" alt="Ilmaa's Elegance banner 1" />
+        </div>
+        <div class="slide">
+          <img src="assets/images/banners/hero-2.webp" alt="Ilmaa's Elegance banner 2" />
+        </div>
+        <div class="slide">
+          <img src="assets/images/banners/hero-3.webp" alt="Ilmaa's Elegance banner 3" />
+        </div>
+      </div>
+      <button class="arr prev" style="left: 14px" aria-label="Previous">‹</button
+      ><button class="arr next" style="right: 14px" aria-label="Next">›</button>
+    </div>
+    <div class="dots">
+      <button aria-label="Slide 1"></button><button aria-label="Slide 2"></button
+      ><button aria-label="Slide 3"></button>
+    </div>
+    <div class="h3btn" style="justify-content: center; margin: 12px 16px 18px">
+      <a class="pb lg" href="#quiz"><span>আপনার রুটিন খুঁজুন</span></a
+      ><a class="btn ghost" href="#shop">Shop Now</a>
+    </div>
+    <div class="marq" id="brands">
+      <div>
+        <button class="bi" data-br="Cetaphil">
+          <i><img src="assets/images/brands/cetaphil.webp" alt="" /></i>Cetaphil</button
+        ><button class="bi" data-br="Nivea">
+          <i><img src="assets/images/brands/nivea.webp" alt="" /></i>Nivea</button
+        ><button class="bi" data-br="Vaseline">
+          <i><img src="assets/images/brands/vaseline.webp" alt="" /></i>Vaseline</button
+        ><button class="bi" data-br="Aveeno">
+          <i><img src="assets/images/brands/aveeno.webp" alt="" /></i>Aveeno</button
+        ><button class="bi" data-br="TRESemmé">
+          <i><img src="assets/images/brands/tresemme.webp" alt="" /></i>TRESemmé</button
+        ><button class="bi" data-br="Neutrogena">
+          <i><img src="assets/images/brands/neutrogena.webp" alt="" /></i>Neutrogena</button
+        ><button class="bi" data-br="In Your Heart">
+          <i><img src="assets/images/brands/in-your-heart.webp" alt="" /></i>In Your Heart</button
+        ><button class="bi" data-br="medicube">
+          <i><img src="assets/images/brands/medicube.webp" alt="" /></i>medicube</button
+        ><button class="bi" data-br="COSRX">
+          <i><img src="assets/images/brands/cosrx.webp" alt="" /></i>COSRX</button
+        ><button class="bi" data-br="Sunsilk">
+          <i><img src="assets/images/brands/sunsilk.webp" alt="" /></i>Sunsilk</button
+        ><button class="bi" data-br="BREYLEE">
+          <i><img src="assets/images/brands/breylee.webp" alt="" /></i>BREYLEE</button
+        ><button class="bi" data-br="Chemist at Play">
+          <i><img src="assets/images/brands/chemist-at-play.webp" alt="" /></i>Chemist at Play</button
+        ><button class="bi" data-br="Eucerin">
+          <i><img src="assets/images/brands/eucerin.webp" alt="" /></i>Eucerin</button
+        ><button class="bi" data-br="CeraVe">
+          <i><img src="assets/images/brands/cerave.webp" alt="" /></i>CeraVe</button
+        ><button class="bi" data-br="Celimax">
+          <i><img src="assets/images/brands/celimax.webp" alt="" /></i>Celimax</button
+        ><button class="bi" data-br="SKIN1004">
+          <i><img src="assets/images/brands/skin1004.webp" alt="" /></i>SKIN1004</button
+        ><button class="bi" data-br="Melano CC">
+          <i><img src="assets/images/brands/melano-cc.webp" alt="" /></i>Melano CC</button
+        ><button class="bi" data-br="BE Bodywise">
+          <i><img src="assets/images/brands/be-bodywise.webp" alt="" /></i>BE Bodywise</button
+        ><button class="bi" data-br="Cetaphil">
+          <i><img src="assets/images/brands/cetaphil.webp" alt="" /></i>Cetaphil</button
+        ><button class="bi" data-br="Nivea">
+          <i><img src="assets/images/brands/nivea.webp" alt="" /></i>Nivea</button
+        ><button class="bi" data-br="Vaseline">
+          <i><img src="assets/images/brands/vaseline.webp" alt="" /></i>Vaseline</button
+        ><button class="bi" data-br="Aveeno">
+          <i><img src="assets/images/brands/aveeno.webp" alt="" /></i>Aveeno</button
+        ><button class="bi" data-br="TRESemmé">
+          <i><img src="assets/images/brands/tresemme.webp" alt="" /></i>TRESemmé</button
+        ><button class="bi" data-br="Neutrogena">
+          <i><img src="assets/images/brands/neutrogena.webp" alt="" /></i>Neutrogena</button
+        ><button class="bi" data-br="In Your Heart">
+          <i><img src="assets/images/brands/in-your-heart.webp" alt="" /></i>In Your Heart</button
+        ><button class="bi" data-br="medicube">
+          <i><img src="assets/images/brands/medicube.webp" alt="" /></i>medicube</button
+        ><button class="bi" data-br="COSRX">
+          <i><img src="assets/images/brands/cosrx.webp" alt="" /></i>COSRX</button
+        ><button class="bi" data-br="Sunsilk">
+          <i><img src="assets/images/brands/sunsilk.webp" alt="" /></i>Sunsilk</button
+        ><button class="bi" data-br="BREYLEE">
+          <i><img src="assets/images/brands/breylee.webp" alt="" /></i>BREYLEE</button
+        ><button class="bi" data-br="Chemist at Play">
+          <i><img src="assets/images/brands/chemist-at-play.webp" alt="" /></i>Chemist at Play</button
+        ><button class="bi" data-br="Eucerin">
+          <i><img src="assets/images/brands/eucerin.webp" alt="" /></i>Eucerin</button
+        ><button class="bi" data-br="CeraVe">
+          <i><img src="assets/images/brands/cerave.webp" alt="" /></i>CeraVe</button
+        ><button class="bi" data-br="Celimax">
+          <i><img src="assets/images/brands/celimax.webp" alt="" /></i>Celimax</button
+        ><button class="bi" data-br="SKIN1004">
+          <i><img src="assets/images/brands/skin1004.webp" alt="" /></i>SKIN1004</button
+        ><button class="bi" data-br="Melano CC">
+          <i><img src="assets/images/brands/melano-cc.webp" alt="" /></i>Melano CC</button
+        ><button class="bi" data-br="BE Bodywise">
+          <i><img src="assets/images/brands/be-bodywise.webp" alt="" /></i>BE Bodywise
+        </button>
+      </div>
+    </div>
+    <section class="wrap" id="offer">
+      <div class="deal">
+        <div class="col fx-l rv">
+          <h2 class="sub-h"><span>Limited time</span>Current Offers</h2>
+          <div class="offers">
+            <div class="offer one rv">
+              <div class="otext">
+                <span>সব product-এ</span>
+                <h3>১০% বিশেষ ছাড়</h3>
+                <p>শীতের ত্বকের যত্ন</p>
+                <div class="cd" data-end="2026-12-31T23:59:00+06:00"></div>
+              </div>
+              <div class="oimg">
+                <img src="assets/images/content/photo-01.webp" alt="" /><img
+                  src="assets/images/brands/cetaphil.webp"
+                  alt=""
+                /><img src="assets/images/brands/nivea.webp" alt="" />
+              </div>
+            </div>
+            <div class="offer two rv">
+              <div class="otext">
+                <span>Body Care</span>
+                <h3>শীতের Lotion অফার</h3>
+                <p>নরম, কোমল ত্বকের জন্য</p>
+                <div class="cd" data-end="2027-01-15T23:59:00+06:00"></div>
+              </div>
+              <div class="oimg">
+                <img src="assets/images/content/photo-02.webp" alt="" /><img
+                  src="assets/images/brands/in-your-heart.webp"
+                  alt=""
+                /><img src="assets/images/content/photo-03.webp" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col fx-r rv">
+          <h2 class="sub-h"><span>Watch &amp; Learn</span>Beauty Tips Video</h2>
+          <div class="vids">
+            <div class="reel rv" data-u="https://www.facebook.com/reel/1014333191213611">
+              <button class="play" aria-label="Play video">
+                <img src="assets/images/content/photo-04.webp" alt="" /><span class="ic">▶</span
+                ><span class="cap"><b>Serum ব্যবহারের টিপস</b>কোন ত্বকে কীভাবে লাগাবেন</span>
+              </button>
+            </div>
+            <div class="reel rv" data-u="https://www.facebook.com/reel/1335774122089733">
+              <button class="play" aria-label="Play video">
+                <img src="assets/images/content/photo-05.webp" alt="" /><span class="ic">▶</span
+                ><span class="cap"><b>ব্রণ ও দাগের যত্ন</b>ত্বক বুঝে product বেছে নিন</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap">
+      <h2>Categories</h2>
+      <div class="circles">
+        <a class="rv fx-z" href="#shop" data-cat="Skin Care"
+          ><i><img src="assets/images/categories/skin-care.webp" alt="" /></i>Skin Care</a
+        ><a class="rv fx-z" href="#shop" data-cat="Lips"
+          ><i><img src="assets/images/products/vaseline-lip-therapy-rosy-lips.webp" alt="" /></i>Lips</a
+        ><a class="rv fx-z" href="#shop" data-cat="Hair Care"
+          ><i><img src="assets/images/products/tresemme-rich-moisture-shampoo.webp" alt="" /></i>Hair Care</a
+        ><a class="rv fx-z" href="#shop" data-cat="Personal Care"
+          ><i><img src="assets/images/products/chemist-at-play-brightening-roll-on.webp" alt="" /></i>Personal
+          Care</a
+        ><a class="rv fx-z" href="#shop" data-cat="Mom & Baby"
+          ><i><img src="assets/images/products/aveeno-baby-daily-moisture-lotion.webp" alt="" /></i>Mom &
+          Baby</a
+        ><a class="rv fx-z" href="#shop" data-cat="Body Lotion"
+          ><i><img src="assets/images/products/nivea-cocoa-nourish-body-lotion.webp" alt="" /></i>Body
+          Lotion</a
+        ><a class="rv fx-z" href="#shop" data-cat="Serum"
+          ><i><img src="assets/images/products/celimax-retinal-shot-tightening-booster.webp" alt="" /></i
+          >Serum</a
+        >
+      </div>
+    </section>
+    <section class="wrap picks">
+      <h2>আমাদের বাছাই</h2>
+      <div class="tabs" role="tablist">
+        <button class="on" data-tab="0">New Arrivals</button><button data-tab="1">Best Sellers</button
+        ><button data-tab="2">Winter Care</button><button data-tab="3">Mom &amp; Baby</button>
+      </div>
+    </section>
+    <div class="panel on">
+      <div class="flow">
+        <div>
+          <article class="card" data-s="hair serum sunsilk hair care" data-c="Hair Care">
+            <em>-10%</em><button class="wish" data-w="sunsilk" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img src="assets/images/products/sunsilk-hair-serum.webp" alt="Sunsilk Hair Serum" />
+            </div>
+            <small>Sunsilk</small>
+            <h3>Hair Serum</h3>
+            <p><b>৳468</b> <s>৳520</s></p>
+            <button class="btn add" data-id="sunsilk">Add to bag</button>
+          </article>
+          <article class="card" data-s="baby daily moisture lotion aveeno baby cream" data-c="Baby Cream">
+            <em>-10%</em><button class="wish" data-w="avlot" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/aveeno-baby-daily-moisture-lotion.webp"
+                alt="Aveeno Baby Daily Moisture Lotion"
+              />
+            </div>
+            <small>Aveeno</small>
+            <h3>Baby Daily Moisture Lotion</h3>
+            <p><b>৳1,035</b> <s>৳1,150</s></p>
+            <button class="btn add" data-id="avlot">Add to bag</button>
+          </article>
+          <article class="card" data-s="baby hair & body wash aveeno baby cream" data-c="Baby Cream">
+            <em>-10%</em><button class="wish" data-w="avwash" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/aveeno-baby-hair-body-wash.webp"
+                alt="Aveeno Baby Hair & Body Wash"
+              />
+            </div>
+            <small>Aveeno</small>
+            <h3>Baby Hair & Body Wash</h3>
+            <p><b>৳1,125</b> <s>৳1,250</s></p>
+            <button class="btn add" data-id="avwash">Add to bag</button>
+          </article>
+          <article class="card" data-s="smooth & shine shampoo tresemmé hair care" data-c="Hair Care">
+            <em>-10%</em><button class="wish" data-w="tsmooth" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/tresemme-smooth-shine-shampoo.webp"
+                alt="TRESemmé Smooth & Shine Shampoo"
+              />
+            </div>
+            <small>TRESemmé</small>
+            <h3>Smooth & Shine Shampoo</h3>
+            <p><b>৳711</b> <s>৳790</s></p>
+            <button class="btn add" data-id="tsmooth">Add to bag</button>
+          </article>
+          <article
+            class="card"
+            data-s="fresh that lasts deodorant medicube personal care"
+            data-c="Personal Care"
+          >
+            <em>-10%</em><button class="wish" data-w="medicube" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/medicube-fresh-that-lasts-deodorant.webp"
+                alt="medicube Fresh That Lasts Deodorant"
+              />
+            </div>
+            <small>medicube</small>
+            <h3>Fresh That Lasts Deodorant</h3>
+            <p><b>৳1,071</b> <s>৳1,190</s></p>
+            <button class="btn add" data-id="medicube">Add to bag</button>
+          </article>
+          <article class="card" data-s="low ph good morning gel cleanser cosrx facewash" data-c="Facewash">
+            <em>-10%</em><button class="wish" data-w="cosrx" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/cosrx-low-ph-good-morning-gel-cleanser.webp"
+                alt="COSRX Low pH Good Morning Gel Cleanser"
+              />
+            </div>
+            <small>COSRX</small>
+            <h3>Low pH Good Morning Gel Cleanser</h3>
+            <p><b>৳675</b> <s>৳750</s></p>
+            <button class="btn add" data-id="cosrx">Add to bag</button>
+          </article>
+          <article class="card" data-s="aloe & hydration body lotion nivea body lotion" data-c="Body Lotion">
+            <em>-10%</em><button class="wish" data-w="aloe" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/nivea-aloe-hydration-body-lotion.webp"
+                alt="Nivea Aloe & Hydration Body Lotion"
+              />
+            </div>
+            <small>Nivea</small>
+            <h3>Aloe & Hydration Body Lotion</h3>
+            <p><b>৳621</b> <s>৳690</s></p>
+            <button class="btn add" data-id="aloe">Add to bag</button>
+          </article>
+          <article class="card" data-s="vitamin c essence melano cc essence" data-c="Essence">
+            <em>-10%</em><button class="wish" data-w="melano" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/melano-cc-vitamin-c-essence.webp"
+                alt="Melano CC Vitamin C Essence"
+              />
+            </div>
+            <small>Melano CC</small>
+            <h3>Vitamin C Essence</h3>
+            <p><b>৳1,035</b> <s>৳1,150</s></p>
+            <button class="btn add" data-id="melano">Add to bag</button>
+          </article>
+          <article class="card" data-s="hair serum sunsilk hair care" data-c="Hair Care">
+            <em>-10%</em><button class="wish" data-w="sunsilk" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img src="assets/images/products/sunsilk-hair-serum.webp" alt="Sunsilk Hair Serum" />
+            </div>
+            <small>Sunsilk</small>
+            <h3>Hair Serum</h3>
+            <p><b>৳468</b> <s>৳520</s></p>
+            <button class="btn add" data-id="sunsilk">Add to bag</button>
+          </article>
+          <article class="card" data-s="baby daily moisture lotion aveeno baby cream" data-c="Baby Cream">
+            <em>-10%</em><button class="wish" data-w="avlot" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/aveeno-baby-daily-moisture-lotion.webp"
+                alt="Aveeno Baby Daily Moisture Lotion"
+              />
+            </div>
+            <small>Aveeno</small>
+            <h3>Baby Daily Moisture Lotion</h3>
+            <p><b>৳1,035</b> <s>৳1,150</s></p>
+            <button class="btn add" data-id="avlot">Add to bag</button>
+          </article>
+          <article class="card" data-s="baby hair & body wash aveeno baby cream" data-c="Baby Cream">
+            <em>-10%</em><button class="wish" data-w="avwash" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/aveeno-baby-hair-body-wash.webp"
+                alt="Aveeno Baby Hair & Body Wash"
+              />
+            </div>
+            <small>Aveeno</small>
+            <h3>Baby Hair & Body Wash</h3>
+            <p><b>৳1,125</b> <s>৳1,250</s></p>
+            <button class="btn add" data-id="avwash">Add to bag</button>
+          </article>
+          <article class="card" data-s="smooth & shine shampoo tresemmé hair care" data-c="Hair Care">
+            <em>-10%</em><button class="wish" data-w="tsmooth" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/tresemme-smooth-shine-shampoo.webp"
+                alt="TRESemmé Smooth & Shine Shampoo"
+              />
+            </div>
+            <small>TRESemmé</small>
+            <h3>Smooth & Shine Shampoo</h3>
+            <p><b>৳711</b> <s>৳790</s></p>
+            <button class="btn add" data-id="tsmooth">Add to bag</button>
+          </article>
+          <article
+            class="card"
+            data-s="fresh that lasts deodorant medicube personal care"
+            data-c="Personal Care"
+          >
+            <em>-10%</em><button class="wish" data-w="medicube" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/medicube-fresh-that-lasts-deodorant.webp"
+                alt="medicube Fresh That Lasts Deodorant"
+              />
+            </div>
+            <small>medicube</small>
+            <h3>Fresh That Lasts Deodorant</h3>
+            <p><b>৳1,071</b> <s>৳1,190</s></p>
+            <button class="btn add" data-id="medicube">Add to bag</button>
+          </article>
+          <article class="card" data-s="low ph good morning gel cleanser cosrx facewash" data-c="Facewash">
+            <em>-10%</em><button class="wish" data-w="cosrx" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/cosrx-low-ph-good-morning-gel-cleanser.webp"
+                alt="COSRX Low pH Good Morning Gel Cleanser"
+              />
+            </div>
+            <small>COSRX</small>
+            <h3>Low pH Good Morning Gel Cleanser</h3>
+            <p><b>৳675</b> <s>৳750</s></p>
+            <button class="btn add" data-id="cosrx">Add to bag</button>
+          </article>
+          <article class="card" data-s="aloe & hydration body lotion nivea body lotion" data-c="Body Lotion">
+            <em>-10%</em><button class="wish" data-w="aloe" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/nivea-aloe-hydration-body-lotion.webp"
+                alt="Nivea Aloe & Hydration Body Lotion"
+              />
+            </div>
+            <small>Nivea</small>
+            <h3>Aloe & Hydration Body Lotion</h3>
+            <p><b>৳621</b> <s>৳690</s></p>
+            <button class="btn add" data-id="aloe">Add to bag</button>
+          </article>
+          <article class="card" data-s="vitamin c essence melano cc essence" data-c="Essence">
+            <em>-10%</em><button class="wish" data-w="melano" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/melano-cc-vitamin-c-essence.webp"
+                alt="Melano CC Vitamin C Essence"
+              />
+            </div>
+            <small>Melano CC</small>
+            <h3>Vitamin C Essence</h3>
+            <p><b>৳1,035</b> <s>৳1,150</s></p>
+            <button class="btn add" data-id="melano">Add to bag</button>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="flow rev">
+        <div>
+          <article class="card" data-s="gentle skin cleanser cetaphil face cleanser" data-c="Face Cleanser">
+            <em>-10%</em><button class="wish" data-w="cetc" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/cetaphil-gentle-skin-cleanser.webp"
+                alt="Cetaphil Gentle Skin Cleanser"
+              />
+            </div>
+            <small>Cetaphil</small>
+            <h3>Gentle Skin Cleanser</h3>
+            <p><b>৳585</b> <s>৳650</s></p>
+            <button class="btn add" data-id="cetc">Add to bag</button>
+          </article>
+          <article class="card" data-s="moisturising cream cetaphil moisturizer" data-c="Moisturizer">
+            <em>-10%</em><button class="wish" data-w="cream" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/cetaphil-moisturising-cream.webp"
+                alt="Cetaphil Moisturising Cream"
+              />
+            </div>
+            <small>Cetaphil</small>
+            <h3>Moisturising Cream</h3>
+            <p><b>৳1,665</b> <s>৳1,850</s></p>
+            <button class="btn add" data-id="cream">Add to bag</button>
+          </article>
+          <article
+            class="card"
+            data-s="cherry blossom body lotion in your heart body lotion"
+            data-c="Body Lotion"
+          >
+            <em>-10%</em><button class="wish" data-w="cherry" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/in-your-heart-cherry-blossom-body-lotion.webp"
+                alt="In Your Heart Cherry Blossom Body Lotion"
+              />
+            </div>
+            <small>In Your Heart</small>
+            <h3>Cherry Blossom Body Lotion</h3>
+            <p><b>৳1,125</b> <s>৳1,250</s></p>
+            <button class="btn add" data-id="cherry">Add to bag</button>
+          </article>
+          <article
+            class="card"
+            data-s="daily sun body lotion spf 50+ in your heart body lotion"
+            data-c="Body Lotion"
+          >
+            <em>-10%</em><button class="wish" data-w="iyhsun" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/in-your-heart-daily-sun-body-lotion-spf-50.webp"
+                alt="In Your Heart Daily Sun Body Lotion SPF 50+"
+              />
+            </div>
+            <small>In Your Heart</small>
+            <h3>Daily Sun Body Lotion SPF 50+</h3>
+            <p><b>৳1,215</b> <s>৳1,350</s></p>
+            <button class="btn add" data-id="iyhsun">Add to bag</button>
+          </article>
+          <article
+            class="card"
+            data-s="healing multi-purpose ointment cetaphil moisturizer"
+            data-c="Moisturizer"
+          >
+            <em>-10%</em><button class="wish" data-w="heal" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/cetaphil-healing-multi-purpose-ointment.webp"
+                alt="Cetaphil Healing Multi-Purpose Ointment"
+              />
+            </div>
+            <small>Cetaphil</small>
+            <h3>Healing Multi-Purpose Ointment</h3>
+            <p><b>৳1,395</b> <s>৳1,550</s></p>
+            <button class="btn add" data-id="heal">Add to bag</button>
+          </article>
+          <article class="card" data-s="lip therapy rouge romance vaseline lips" data-c="Lips">
+            <em>-10%</em><button class="wish" data-w="rouge" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/vaseline-lip-therapy-rouge-romance.webp"
+                alt="Vaseline Lip Therapy Rouge Romance"
+              />
+            </div>
+            <small>Vaseline</small>
+            <h3>Lip Therapy Rouge Romance</h3>
+            <p><b>৳378</b> <s>৳420</s></p>
+            <button class="btn add" data-id="rouge">Add to bag</button>
+          </article>
+          <article class="card" data-s="retinal shot tightening booster celimax serum" data-c="Serum">
+            <em>-10%</em><button class="wish" data-w="celimax" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/celimax-retinal-shot-tightening-booster.webp"
+                alt="Celimax Retinal Shot Tightening Booster"
+              />
+            </div>
+            <small>Celimax</small>
+            <h3>Retinal Shot Tightening Booster</h3>
+            <p><b>৳1,485</b> <s>৳1,650</s></p>
+            <button class="btn add" data-id="celimax">Add to bag</button>
+          </article>
+          <article class="card" data-s="rich moisture shampoo tresemmé hair care" data-c="Hair Care">
+            <em>-10%</em><button class="wish" data-w="trich" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/tresemme-rich-moisture-shampoo.webp"
+                alt="TRESemmé Rich Moisture Shampoo"
+              />
+            </div>
+            <small>TRESemmé</small>
+            <h3>Rich Moisture Shampoo</h3>
+            <p><b>৳711</b> <s>৳790</s></p>
+            <button class="btn add" data-id="trich">Add to bag</button>
+          </article>
+          <article class="card" data-s="gentle skin cleanser cetaphil face cleanser" data-c="Face Cleanser">
+            <em>-10%</em><button class="wish" data-w="cetc" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/cetaphil-gentle-skin-cleanser.webp"
+                alt="Cetaphil Gentle Skin Cleanser"
+              />
+            </div>
+            <small>Cetaphil</small>
+            <h3>Gentle Skin Cleanser</h3>
+            <p><b>৳585</b> <s>৳650</s></p>
+            <button class="btn add" data-id="cetc">Add to bag</button>
+          </article>
+          <article class="card" data-s="moisturising cream cetaphil moisturizer" data-c="Moisturizer">
+            <em>-10%</em><button class="wish" data-w="cream" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/cetaphil-moisturising-cream.webp"
+                alt="Cetaphil Moisturising Cream"
+              />
+            </div>
+            <small>Cetaphil</small>
+            <h3>Moisturising Cream</h3>
+            <p><b>৳1,665</b> <s>৳1,850</s></p>
+            <button class="btn add" data-id="cream">Add to bag</button>
+          </article>
+          <article
+            class="card"
+            data-s="cherry blossom body lotion in your heart body lotion"
+            data-c="Body Lotion"
+          >
+            <em>-10%</em><button class="wish" data-w="cherry" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/in-your-heart-cherry-blossom-body-lotion.webp"
+                alt="In Your Heart Cherry Blossom Body Lotion"
+              />
+            </div>
+            <small>In Your Heart</small>
+            <h3>Cherry Blossom Body Lotion</h3>
+            <p><b>৳1,125</b> <s>৳1,250</s></p>
+            <button class="btn add" data-id="cherry">Add to bag</button>
+          </article>
+          <article
+            class="card"
+            data-s="daily sun body lotion spf 50+ in your heart body lotion"
+            data-c="Body Lotion"
+          >
+            <em>-10%</em><button class="wish" data-w="iyhsun" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/in-your-heart-daily-sun-body-lotion-spf-50.webp"
+                alt="In Your Heart Daily Sun Body Lotion SPF 50+"
+              />
+            </div>
+            <small>In Your Heart</small>
+            <h3>Daily Sun Body Lotion SPF 50+</h3>
+            <p><b>৳1,215</b> <s>৳1,350</s></p>
+            <button class="btn add" data-id="iyhsun">Add to bag</button>
+          </article>
+          <article
+            class="card"
+            data-s="healing multi-purpose ointment cetaphil moisturizer"
+            data-c="Moisturizer"
+          >
+            <em>-10%</em><button class="wish" data-w="heal" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/cetaphil-healing-multi-purpose-ointment.webp"
+                alt="Cetaphil Healing Multi-Purpose Ointment"
+              />
+            </div>
+            <small>Cetaphil</small>
+            <h3>Healing Multi-Purpose Ointment</h3>
+            <p><b>৳1,395</b> <s>৳1,550</s></p>
+            <button class="btn add" data-id="heal">Add to bag</button>
+          </article>
+          <article class="card" data-s="lip therapy rouge romance vaseline lips" data-c="Lips">
+            <em>-10%</em><button class="wish" data-w="rouge" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/vaseline-lip-therapy-rouge-romance.webp"
+                alt="Vaseline Lip Therapy Rouge Romance"
+              />
+            </div>
+            <small>Vaseline</small>
+            <h3>Lip Therapy Rouge Romance</h3>
+            <p><b>৳378</b> <s>৳420</s></p>
+            <button class="btn add" data-id="rouge">Add to bag</button>
+          </article>
+          <article class="card" data-s="retinal shot tightening booster celimax serum" data-c="Serum">
+            <em>-10%</em><button class="wish" data-w="celimax" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/celimax-retinal-shot-tightening-booster.webp"
+                alt="Celimax Retinal Shot Tightening Booster"
+              />
+            </div>
+            <small>Celimax</small>
+            <h3>Retinal Shot Tightening Booster</h3>
+            <p><b>৳1,485</b> <s>৳1,650</s></p>
+            <button class="btn add" data-id="celimax">Add to bag</button>
+          </article>
+          <article class="card" data-s="rich moisture shampoo tresemmé hair care" data-c="Hair Care">
+            <em>-10%</em><button class="wish" data-w="trich" aria-label="Wishlist">♥</button>
+            <div class="pic">
+              <img
+                src="assets/images/products/tresemme-rich-moisture-shampoo.webp"
+                alt="TRESemmé Rich Moisture Shampoo"
+              />
+            </div>
+            <small>TRESemmé</small>
+            <h3>Rich Moisture Shampoo</h3>
+            <p><b>৳711</b> <s>৳790</s></p>
+            <button class="btn add" data-id="trich">Add to bag</button>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div class="panel wrapx">
+      <div class="grid">
+        <article class="card rv" data-s="moisturising cream cetaphil moisturizer" data-c="Moisturizer">
+          <em>-10%</em><button class="wish" data-w="cream" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/cetaphil-moisturising-cream.webp"
+              alt="Cetaphil Moisturising Cream"
+            />
+          </div>
+          <small>Cetaphil</small>
+          <h3>Moisturising Cream</h3>
+          <p><b>৳1,665</b> <s>৳1,850</s></p>
+          <button class="btn add" data-id="cream">Add to bag</button>
+        </article>
+        <article
+          class="card rv"
+          data-s="healing multi-purpose ointment cetaphil moisturizer"
+          data-c="Moisturizer"
+        >
+          <em>-10%</em><button class="wish" data-w="heal" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/cetaphil-healing-multi-purpose-ointment.webp"
+              alt="Cetaphil Healing Multi-Purpose Ointment"
+            />
+          </div>
+          <small>Cetaphil</small>
+          <h3>Healing Multi-Purpose Ointment</h3>
+          <p><b>৳1,395</b> <s>৳1,550</s></p>
+          <button class="btn add" data-id="heal">Add to bag</button>
+        </article>
+        <article class="card rv" data-s="soft moisturising cream nivea moisturizer" data-c="Moisturizer">
+          <em>-10%</em><button class="wish" data-w="soft" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/nivea-soft-moisturising-cream.webp"
+              alt="Nivea Soft Moisturising Cream"
+            />
+          </div>
+          <small>Nivea</small>
+          <h3>Soft Moisturising Cream</h3>
+          <p><b>৳405</b> <s>৳450</s></p>
+          <button class="btn add" data-id="soft">Add to bag</button>
+        </article>
+        <article
+          class="card rv"
+          data-s="ultra gentle face & body cream neutrogena moisturizer"
+          data-c="Moisturizer"
+        >
+          <em>-10%</em><button class="wish" data-w="neutro" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/neutrogena-ultra-gentle-face-body-cream.webp"
+              alt="Neutrogena Ultra Gentle Face & Body Cream"
+            />
+          </div>
+          <small>Neutrogena</small>
+          <h3>Ultra Gentle Face & Body Cream</h3>
+          <p><b>৳891</b> <s>৳990</s></p>
+          <button class="btn add" data-id="neutro">Add to bag</button>
+        </article>
+        <article class="card rv" data-s="pro derma repair cream vaseline moisturizer" data-c="Moisturizer">
+          <em>-10%</em><button class="wish" data-w="derma" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/vaseline-pro-derma-repair-cream.webp"
+              alt="Vaseline Pro Derma Repair Cream"
+            />
+          </div>
+          <small>Vaseline</small>
+          <h3>Pro Derma Repair Cream</h3>
+          <p><b>৳801</b> <s>৳890</s></p>
+          <button class="btn add" data-id="derma">Add to bag</button>
+        </article>
+      </div>
+    </div>
+    <div class="panel wrapx">
+      <div class="grid">
+        <article class="card rv" data-s="baby daily care lotion aveeno baby cream" data-c="Baby Cream">
+          <em>-10%</em><button class="wish" data-w="avcare" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/aveeno-baby-daily-care-lotion.webp"
+              alt="Aveeno Baby Daily Care Lotion"
+            />
+          </div>
+          <small>Aveeno</small>
+          <h3>Baby Daily Care Lotion</h3>
+          <p><b>৳855</b> <s>৳950</s></p>
+          <button class="btn add" data-id="avcare">Add to bag</button>
+        </article>
+        <article class="card rv" data-s="baby hair & body wash aveeno baby cream" data-c="Baby Cream">
+          <em>-10%</em><button class="wish" data-w="avwash" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/aveeno-baby-hair-body-wash.webp"
+              alt="Aveeno Baby Hair & Body Wash"
+            />
+          </div>
+          <small>Aveeno</small>
+          <h3>Baby Hair & Body Wash</h3>
+          <p><b>৳1,125</b> <s>৳1,250</s></p>
+          <button class="btn add" data-id="avwash">Add to bag</button>
+        </article>
+        <article class="card rv" data-s="baby daily moisture lotion aveeno baby cream" data-c="Baby Cream">
+          <em>-10%</em><button class="wish" data-w="avlot" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/aveeno-baby-daily-moisture-lotion.webp"
+              alt="Aveeno Baby Daily Moisture Lotion"
+            />
+          </div>
+          <small>Aveeno</small>
+          <h3>Baby Daily Moisture Lotion</h3>
+          <p><b>৳1,035</b> <s>৳1,150</s></p>
+          <button class="btn add" data-id="avlot">Add to bag</button>
+        </article>
+        <article class="card rv" data-s="baby soothing relief cream aveeno baby cream" data-c="Baby Cream">
+          <em>-10%</em><button class="wish" data-w="avsooth" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/aveeno-baby-soothing-relief-cream.webp"
+              alt="Aveeno Baby Soothing Relief Cream"
+            />
+          </div>
+          <small>Aveeno</small>
+          <h3>Baby Soothing Relief Cream</h3>
+          <p><b>৳1,035</b> <s>৳1,150</s></p>
+          <button class="btn add" data-id="avsooth">Add to bag</button>
+        </article>
+        <article class="card rv" data-s="baby calming comfort lotion aveeno baby cream" data-c="Baby Cream">
+          <em>-10%</em><button class="wish" data-w="avcalm" aria-label="Wishlist">♥</button>
+          <div class="pic">
+            <img
+              src="assets/images/products/aveeno-baby-calming-comfort-lotion.webp"
+              alt="Aveeno Baby Calming Comfort Lotion"
+            />
+          </div>
+          <small>Aveeno</small>
+          <h3>Baby Calming Comfort Lotion</h3>
+          <p><b>৳945</b> <s>৳1,050</s></p>
+          <button class="btn add" data-id="avcalm">Add to bag</button>
+        </article>
+      </div>
+    </div>
+    <section class="sw" id="h3">
+      <div class="swbg"></div>
+      <div class="word" aria-hidden="true"></div>
+      <div class="fl" aria-hidden="true"></div>
+      <div class="swin">
+        <div class="swt">
+          <h2></h2>
+          <p></p>
+          <b></b><button class="btn add">Add to bag</button>
+        </div>
+        <div class="swp"><img alt="" /></div>
+        <div class="sws">
+          <h3>আপনার পছন্দ বেছে নিন</h3>
+          <p>ছবিতে চাপুন বা slide করুন।</p>
+          <div class="th"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="shop">
+      <h2 id="shoptitle">All Products</h2>
+      <div class="shop">
+        <div class="side rv fx-l">
+          <h3>Categories</h3>
+          <a href="#shop" data-cat="">All Products</a>
+          <details>
+            <summary>Make UP</summary>
+            <a href="#shop" data-cat="Eyes" class="">Eyes</a><a href="#shop" data-cat="Face" class="">Face</a
+            ><a href="#shop" data-cat="Lips" class="">Lips</a
+            ><a href="#shop" data-cat="Nails" class="">Nails</a>
+          </details>
+          <details>
+            <summary>Skin Care</summary>
+            <a href="#shop" data-cat="Cleansing Milk" class="">Cleansing Milk</a
+            ><a href="#shop" data-cat="Essence" class="">Essence</a
+            ><a href="#shop" data-cat="Face Cleanser" class="">Face Cleanser</a
+            ><a href="#shop" data-cat="Facewash" class="">Facewash</a
+            ><a href="#shop" data-cat="Foam Cleanser" class="">Foam Cleanser</a
+            ><a href="#shop" data-cat="Makeup Remover" class="">Makeup Remover</a
+            ><a href="#shop" data-cat="Mask" class="">Mask</a
+            ><a href="#shop" data-cat="Moisturizer" class="">Moisturizer</a
+            ><a href="#shop" data-cat="Anti-Aging Cream" class="sub">Anti-Aging Cream</a
+            ><a href="#shop" data-cat="Day Cream" class="sub">Day Cream</a
+            ><a href="#shop" data-cat="Night Cream" class="sub">Night Cream</a
+            ><a href="#shop" data-cat="Body Lotion" class="sub">Body Lotion</a
+            ><a href="#shop" data-cat="Pimple Patch" class="">Pimple Patch</a
+            ><a href="#shop" data-cat="Scrub" class="">Scrub</a
+            ><a href="#shop" data-cat="Serum" class="">Serum</a
+            ><a href="#shop" data-cat="Skin Care Kit" class="">Skin Care Kit</a
+            ><a href="#shop" data-cat="Soap" class="">Soap</a
+            ><a href="#shop" data-cat="Sunscreen" class="">Sunscreen</a
+            ><a href="#shop" data-cat="Toner" class="">Toner</a
+            ><a href="#shop" data-cat="Soothing Gel" class="">Soothing Gel</a
+            ><a href="#shop" data-cat="Others" class="">Others</a>
+          </details>
+          <details>
+            <summary>Hair Care</summary>
+            <a href="#shop" data-cat="Hair Mask" class="">Hair Mask</a
+            ><a href="#shop" data-cat="Hair Oil" class="">Hair Oil</a>
+          </details>
+          <details>
+            <summary>Personal Care</summary>
+            <a href="#shop" data-cat="Shower Gel" class="">Shower Gel</a
+            ><a href="#shop" data-cat="Accessories" class="">Accessories</a
+            ><a href="#shop" data-cat="Air Freshener" class="">Air Freshener</a>
+          </details>
+          <details>
+            <summary>Fragrance</summary>
+            <a href="#shop" data-cat="Body Spray" class="">Body Spray</a
+            ><a href="#shop" data-cat="Men" class="sub">Men</a
+            ><a href="#shop" data-cat="Unisex" class="sub">Unisex</a
+            ><a href="#shop" data-cat="Women" class="sub">Women</a>
+          </details>
+          <details>
+            <summary>Mom & Baby</summary>
+            <a href="#shop" data-cat="Baby Cream" class="">Baby Cream</a
+            ><a href="#shop" data-cat="Baby Oil" class="">Baby Oil</a>
+          </details>
+          <details>
+            <summary>Hygiene</summary>
+            <a href="#shop" data-cat="Feminine Hygiene" class="">Feminine Hygiene</a
+            ><a href="#shop" data-cat="Handwash" class="">Handwash</a>
+          </details>
+        </div>
+        <div>
+          <div class="tools">
+            <select id="brand" aria-label="Brand">
+              <option value="">All brands</option>
+              <option>Aveeno</option>
+              <option>BE Bodywise</option>
+              <option>BREYLEE</option>
+              <option>COSRX</option>
+              <option>Celimax</option>
+              <option>CeraVe</option>
+              <option>Cetaphil</option>
+              <option>Chemist at Play</option>
+              <option>Eucerin</option>
+              <option>In Your Heart</option>
+              <option>Melano CC</option>
+              <option>Neutrogena</option>
+              <option>Nivea</option>
+              <option>SKIN1004</option>
+              <option>Sunsilk</option>
+              <option>TRESemmé</option>
+              <option>Vaseline</option>
+              <option>medicube</option></select
+            ><select id="con" aria-label="Concern">
+              <option value="">সব সমস্যা</option>
+              <option value="breylee celimax cosrx chemist">ব্রণ</option>
+              <option value="melano skin1004 celimax cocoa">দাগ</option>
+              <option value="cetc heal cream aloe cherry">শুষ্কতা</option>
+              <option value="trich keratin deep tgel bodywise">চুলের যত্ন</option>
+              <option value="rouge rosy cocoab">ঠোঁট</option>
+              <option value="avcare avwash avlot avsooth avcalm">শিশুর যত্ন</option></select
+            ><select id="sort" aria-label="Sort">
+              <option value="">Featured</option>
+              <option value="lo">দাম: কম থেকে বেশি</option>
+              <option value="hi">দাম: বেশি থেকে কম</option></select
+            ><label
+              >সর্বোচ্চ <b id="mx">৳2000</b
+              ><input type="range" id="max" min="300" max="2000" step="50" value="2000" /></label
+            ><button id="reset">Reset</button><span id="found"></span>
+          </div>
+          <p class="center" id="none" hidden>এই category-র product শীঘ্রই আসছে</p>
+          <div class="grid" id="all">
+            <article
+              class="card rv"
+              data-s="low ph good morning gel cleanser cosrx facewash"
+              data-c="Facewash"
+            >
+              <em>-10%</em><button class="wish" data-w="cosrx" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/cosrx-low-ph-good-morning-gel-cleanser.webp"
+                  alt="COSRX Low pH Good Morning Gel Cleanser"
+                />
+              </div>
+              <small>COSRX</small>
+              <h3>Low pH Good Morning Gel Cleanser</h3>
+              <p><b>৳675</b> <s>৳750</s></p>
+              <button class="btn add" data-id="cosrx">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="gentle skin cleanser cetaphil face cleanser"
+              data-c="Face Cleanser"
+            >
+              <em>-10%</em><button class="wish" data-w="cetc" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/cetaphil-gentle-skin-cleanser.webp"
+                  alt="Cetaphil Gentle Skin Cleanser"
+                />
+              </div>
+              <small>Cetaphil</small>
+              <h3>Gentle Skin Cleanser</h3>
+              <p><b>৳585</b> <s>৳650</s></p>
+              <button class="btn add" data-id="cetc">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="acne treatment facial cleanser breylee facewash"
+              data-c="Facewash"
+            >
+              <em>-10%</em><button class="wish" data-w="breylee" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/breylee-acne-treatment-facial-cleanser.webp"
+                  alt="BREYLEE Acne Treatment Facial Cleanser"
+                />
+              </div>
+              <small>BREYLEE</small>
+              <h3>Acne Treatment Facial Cleanser</h3>
+              <p><b>৳432</b> <s>৳480</s></p>
+              <button class="btn add" data-id="breylee">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="vitamin c essence melano cc essence" data-c="Essence">
+              <em>-10%</em><button class="wish" data-w="melano" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/melano-cc-vitamin-c-essence.webp"
+                  alt="Melano CC Vitamin C Essence"
+                />
+              </div>
+              <small>Melano CC</small>
+              <h3>Vitamin C Essence</h3>
+              <p><b>৳1,035</b> <s>৳1,150</s></p>
+              <button class="btn add" data-id="melano">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="retinal shot tightening booster celimax serum" data-c="Serum">
+              <em>-10%</em><button class="wish" data-w="celimax" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/celimax-retinal-shot-tightening-booster.webp"
+                  alt="Celimax Retinal Shot Tightening Booster"
+                />
+              </div>
+              <small>Celimax</small>
+              <h3>Retinal Shot Tightening Booster</h3>
+              <p><b>৳1,485</b> <s>৳1,650</s></p>
+              <button class="btn add" data-id="celimax">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="centella tone brightening ampoule skin1004 serum" data-c="Serum">
+              <em>-10%</em><button class="wish" data-w="skin1004" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/skin1004-centella-tone-brightening-ampoule.webp"
+                  alt="SKIN1004 Centella Tone Brightening Ampoule"
+                />
+              </div>
+              <small>SKIN1004</small>
+              <h3>Centella Tone Brightening Ampoule</h3>
+              <p><b>৳1,431</b> <s>৳1,590</s></p>
+              <button class="btn add" data-id="skin1004">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="t/gel therapeutic shampoo neutrogena hair care"
+              data-c="Hair Care"
+            >
+              <em>-10%</em><button class="wish" data-w="tgel" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/neutrogena-t-gel-therapeutic-shampoo.webp"
+                  alt="Neutrogena T/Gel Therapeutic Shampoo"
+                />
+              </div>
+              <small>Neutrogena</small>
+              <h3>T/Gel Therapeutic Shampoo</h3>
+              <p><b>৳1,305</b> <s>৳1,450</s></p>
+              <button class="btn add" data-id="tgel">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="rich moisture shampoo tresemmé hair care" data-c="Hair Care">
+              <em>-10%</em><button class="wish" data-w="trich" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/tresemme-rich-moisture-shampoo.webp"
+                  alt="TRESemmé Rich Moisture Shampoo"
+                />
+              </div>
+              <small>TRESemmé</small>
+              <h3>Rich Moisture Shampoo</h3>
+              <p><b>৳711</b> <s>৳790</s></p>
+              <button class="btn add" data-id="trich">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="keratin smooth hair mask tresemmé hair mask" data-c="Hair Mask">
+              <em>-10%</em><button class="wish" data-w="keratin" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/tresemme-keratin-smooth-hair-mask.webp"
+                  alt="TRESemmé Keratin Smooth Hair Mask"
+                />
+              </div>
+              <small>TRESemmé</small>
+              <h3>Keratin Smooth Hair Mask</h3>
+              <p><b>৳765</b> <s>৳850</s></p>
+              <button class="btn add" data-id="keratin">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="deep smoothing moisture mask tresemmé hair mask"
+              data-c="Hair Mask"
+            >
+              <em>-10%</em><button class="wish" data-w="deep" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/tresemme-deep-smoothing-moisture-mask.webp"
+                  alt="TRESemmé Deep Smoothing Moisture Mask"
+                />
+              </div>
+              <small>TRESemmé</small>
+              <h3>Deep Smoothing Moisture Mask</h3>
+              <p><b>৳765</b> <s>৳850</s></p>
+              <button class="btn add" data-id="deep">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="hair growth serum roll-on be bodywise hair care"
+              data-c="Hair Care"
+            >
+              <em>-10%</em><button class="wish" data-w="bodywise" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/be-bodywise-hair-growth-serum-roll-on.webp"
+                  alt="BE Bodywise Hair Growth Serum Roll-On"
+                />
+              </div>
+              <small>BE Bodywise</small>
+              <h3>Hair Growth Serum Roll-On</h3>
+              <p><b>৳891</b> <s>৳990</s></p>
+              <button class="btn add" data-id="bodywise">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="daily sun body lotion spf 50+ in your heart body lotion"
+              data-c="Body Lotion"
+            >
+              <em>-10%</em><button class="wish" data-w="iyhsun" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/in-your-heart-daily-sun-body-lotion-spf-50.webp"
+                  alt="In Your Heart Daily Sun Body Lotion SPF 50+"
+                />
+              </div>
+              <small>In Your Heart</small>
+              <h3>Daily Sun Body Lotion SPF 50+</h3>
+              <p><b>৳1,215</b> <s>৳1,350</s></p>
+              <button class="btn add" data-id="iyhsun">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="cherry blossom body lotion in your heart body lotion"
+              data-c="Body Lotion"
+            >
+              <em>-10%</em><button class="wish" data-w="cherry" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/in-your-heart-cherry-blossom-body-lotion.webp"
+                  alt="In Your Heart Cherry Blossom Body Lotion"
+                />
+              </div>
+              <small>In Your Heart</small>
+              <h3>Cherry Blossom Body Lotion</h3>
+              <p><b>৳1,125</b> <s>৳1,250</s></p>
+              <button class="btn add" data-id="cherry">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="cocoa nourish body lotion nivea body lotion"
+              data-c="Body Lotion"
+            >
+              <em>-10%</em><button class="wish" data-w="cocoa" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/nivea-cocoa-nourish-body-lotion.webp"
+                  alt="Nivea Cocoa Nourish Body Lotion"
+                />
+              </div>
+              <small>Nivea</small>
+              <h3>Cocoa Nourish Body Lotion</h3>
+              <p><b>৳621</b> <s>৳690</s></p>
+              <button class="btn add" data-id="cocoa">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="aloe & hydration body lotion nivea body lotion"
+              data-c="Body Lotion"
+            >
+              <em>-10%</em><button class="wish" data-w="aloe" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/nivea-aloe-hydration-body-lotion.webp"
+                  alt="Nivea Aloe & Hydration Body Lotion"
+                />
+              </div>
+              <small>Nivea</small>
+              <h3>Aloe & Hydration Body Lotion</h3>
+              <p><b>৳621</b> <s>৳690</s></p>
+              <button class="btn add" data-id="aloe">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="fresh that lasts deodorant medicube personal care"
+              data-c="Personal Care"
+            >
+              <em>-10%</em><button class="wish" data-w="medicube" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/medicube-fresh-that-lasts-deodorant.webp"
+                  alt="medicube Fresh That Lasts Deodorant"
+                />
+              </div>
+              <small>medicube</small>
+              <h3>Fresh That Lasts Deodorant</h3>
+              <p><b>৳1,071</b> <s>৳1,190</s></p>
+              <button class="btn add" data-id="medicube">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="brightening roll on chemist at play personal care"
+              data-c="Personal Care"
+            >
+              <em>-10%</em><button class="wish" data-w="chemist" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/chemist-at-play-brightening-roll-on.webp"
+                  alt="Chemist at Play Brightening Roll On"
+                />
+              </div>
+              <small>Chemist at Play</small>
+              <h3>Brightening Roll On</h3>
+              <p><b>৳558</b> <s>৳620</s></p>
+              <button class="btn add" data-id="chemist">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="lip therapy rouge romance vaseline lips" data-c="Lips">
+              <em>-10%</em><button class="wish" data-w="rouge" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/vaseline-lip-therapy-rouge-romance.webp"
+                  alt="Vaseline Lip Therapy Rouge Romance"
+                />
+              </div>
+              <small>Vaseline</small>
+              <h3>Lip Therapy Rouge Romance</h3>
+              <p><b>৳378</b> <s>৳420</s></p>
+              <button class="btn add" data-id="rouge">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="lip therapy rosy lips vaseline lips" data-c="Lips">
+              <em>-10%</em><button class="wish" data-w="rosy" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/vaseline-lip-therapy-rosy-lips.webp"
+                  alt="Vaseline Lip Therapy Rosy Lips"
+                />
+              </div>
+              <small>Vaseline</small>
+              <h3>Lip Therapy Rosy Lips</h3>
+              <p><b>৳315</b> <s>৳350</s></p>
+              <button class="btn add" data-id="rosy">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="lip therapy cocoa butter vaseline lips" data-c="Lips">
+              <em>-10%</em><button class="wish" data-w="cocoab" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/vaseline-lip-therapy-cocoa-butter.webp"
+                  alt="Vaseline Lip Therapy Cocoa Butter"
+                />
+              </div>
+              <small>Vaseline</small>
+              <h3>Lip Therapy Cocoa Butter</h3>
+              <p><b>৳315</b> <s>৳350</s></p>
+              <button class="btn add" data-id="cocoab">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="healing multi-purpose ointment cetaphil moisturizer"
+              data-c="Moisturizer"
+            >
+              <em>-10%</em><button class="wish" data-w="heal" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/cetaphil-healing-multi-purpose-ointment.webp"
+                  alt="Cetaphil Healing Multi-Purpose Ointment"
+                />
+              </div>
+              <small>Cetaphil</small>
+              <h3>Healing Multi-Purpose Ointment</h3>
+              <p><b>৳1,395</b> <s>৳1,550</s></p>
+              <button class="btn add" data-id="heal">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="moisturising cream cetaphil moisturizer" data-c="Moisturizer">
+              <em>-10%</em><button class="wish" data-w="cream" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/cetaphil-moisturising-cream.webp"
+                  alt="Cetaphil Moisturising Cream"
+                />
+              </div>
+              <small>Cetaphil</small>
+              <h3>Moisturising Cream</h3>
+              <p><b>৳1,665</b> <s>৳1,850</s></p>
+              <button class="btn add" data-id="cream">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="original cream eucerin moisturizer" data-c="Moisturizer">
+              <em>-10%</em><button class="wish" data-w="euco" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img src="assets/images/products/eucerin-original-cream.webp" alt="Eucerin Original Cream" />
+              </div>
+              <small>Eucerin</small>
+              <h3>Original Cream</h3>
+              <p><b>৳1,611</b> <s>৳1,790</s></p>
+              <button class="btn add" data-id="euco">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="complete repair cream eucerin moisturizer" data-c="Moisturizer">
+              <em>-10%</em><button class="wish" data-w="eucr" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/eucerin-complete-repair-cream.webp"
+                  alt="Eucerin Complete Repair Cream"
+                />
+              </div>
+              <small>Eucerin</small>
+              <h3>Complete Repair Cream</h3>
+              <p><b>৳1,755</b> <s>৳1,950</s></p>
+              <button class="btn add" data-id="eucr">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="moisturising cream cerave moisturizer" data-c="Moisturizer">
+              <em>-10%</em><button class="wish" data-w="cerave" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/cerave-moisturising-cream.webp"
+                  alt="CeraVe Moisturising Cream"
+                />
+              </div>
+              <small>CeraVe</small>
+              <h3>Moisturising Cream</h3>
+              <p><b>৳1,665</b> <s>৳1,850</s></p>
+              <button class="btn add" data-id="cerave">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="baby daily care lotion aveeno baby cream" data-c="Baby Cream">
+              <em>-10%</em><button class="wish" data-w="avcare" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/aveeno-baby-daily-care-lotion.webp"
+                  alt="Aveeno Baby Daily Care Lotion"
+                />
+              </div>
+              <small>Aveeno</small>
+              <h3>Baby Daily Care Lotion</h3>
+              <p><b>৳855</b> <s>৳950</s></p>
+              <button class="btn add" data-id="avcare">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="baby soothing relief cream aveeno baby cream"
+              data-c="Baby Cream"
+            >
+              <em>-10%</em><button class="wish" data-w="avsooth" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/aveeno-baby-soothing-relief-cream.webp"
+                  alt="Aveeno Baby Soothing Relief Cream"
+                />
+              </div>
+              <small>Aveeno</small>
+              <h3>Baby Soothing Relief Cream</h3>
+              <p><b>৳1,035</b> <s>৳1,150</s></p>
+              <button class="btn add" data-id="avsooth">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="baby calming comfort lotion aveeno baby cream"
+              data-c="Baby Cream"
+            >
+              <em>-10%</em><button class="wish" data-w="avcalm" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/aveeno-baby-calming-comfort-lotion.webp"
+                  alt="Aveeno Baby Calming Comfort Lotion"
+                />
+              </div>
+              <small>Aveeno</small>
+              <h3>Baby Calming Comfort Lotion</h3>
+              <p><b>৳945</b> <s>৳1,050</s></p>
+              <button class="btn add" data-id="avcalm">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="soft moisturising cream nivea moisturizer" data-c="Moisturizer">
+              <em>-10%</em><button class="wish" data-w="soft" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/nivea-soft-moisturising-cream.webp"
+                  alt="Nivea Soft Moisturising Cream"
+                />
+              </div>
+              <small>Nivea</small>
+              <h3>Soft Moisturising Cream</h3>
+              <p><b>৳405</b> <s>৳450</s></p>
+              <button class="btn add" data-id="soft">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="ultra gentle face & body cream neutrogena moisturizer"
+              data-c="Moisturizer"
+            >
+              <em>-10%</em><button class="wish" data-w="neutro" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/neutrogena-ultra-gentle-face-body-cream.webp"
+                  alt="Neutrogena Ultra Gentle Face & Body Cream"
+                />
+              </div>
+              <small>Neutrogena</small>
+              <h3>Ultra Gentle Face & Body Cream</h3>
+              <p><b>৳891</b> <s>৳990</s></p>
+              <button class="btn add" data-id="neutro">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="pro derma repair cream vaseline moisturizer"
+              data-c="Moisturizer"
+            >
+              <em>-10%</em><button class="wish" data-w="derma" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/vaseline-pro-derma-repair-cream.webp"
+                  alt="Vaseline Pro Derma Repair Cream"
+                />
+              </div>
+              <small>Vaseline</small>
+              <h3>Pro Derma Repair Cream</h3>
+              <p><b>৳801</b> <s>৳890</s></p>
+              <button class="btn add" data-id="derma">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="hair serum sunsilk hair care" data-c="Hair Care">
+              <em>-10%</em><button class="wish" data-w="sunsilk" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img src="assets/images/products/sunsilk-hair-serum.webp" alt="Sunsilk Hair Serum" />
+              </div>
+              <small>Sunsilk</small>
+              <h3>Hair Serum</h3>
+              <p><b>৳468</b> <s>৳520</s></p>
+              <button class="btn add" data-id="sunsilk">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="baby hair & body wash aveeno baby cream" data-c="Baby Cream">
+              <em>-10%</em><button class="wish" data-w="avwash" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/aveeno-baby-hair-body-wash.webp"
+                  alt="Aveeno Baby Hair & Body Wash"
+                />
+              </div>
+              <small>Aveeno</small>
+              <h3>Baby Hair & Body Wash</h3>
+              <p><b>৳1,125</b> <s>৳1,250</s></p>
+              <button class="btn add" data-id="avwash">Add to bag</button>
+            </article>
+            <article
+              class="card rv"
+              data-s="baby daily moisture lotion aveeno baby cream"
+              data-c="Baby Cream"
+            >
+              <em>-10%</em><button class="wish" data-w="avlot" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/aveeno-baby-daily-moisture-lotion.webp"
+                  alt="Aveeno Baby Daily Moisture Lotion"
+                />
+              </div>
+              <small>Aveeno</small>
+              <h3>Baby Daily Moisture Lotion</h3>
+              <p><b>৳1,035</b> <s>৳1,150</s></p>
+              <button class="btn add" data-id="avlot">Add to bag</button>
+            </article>
+            <article class="card rv" data-s="smooth & shine shampoo tresemmé hair care" data-c="Hair Care">
+              <em>-10%</em><button class="wish" data-w="tsmooth" aria-label="Wishlist">♥</button>
+              <div class="pic">
+                <img
+                  src="assets/images/products/tresemme-smooth-shine-shampoo.webp"
+                  alt="TRESemmé Smooth & Shine Shampoo"
+                />
+              </div>
+              <small>TRESemmé</small>
+              <h3>Smooth & Shine Shampoo</h3>
+              <p><b>৳711</b> <s>৳790</s></p>
+              <button class="btn add" data-id="tsmooth">Add to bag</button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap" id="quiz" style="scroll-margin-top: 130px">
+      <div class="quiz">
+        <small>SKIN ADVISOR</small>
+        <h2>আপনার রুটিন খুঁজুন</h2>
+        <div class="steps"><i></i><i></i><i></i></div>
+        <div id="qbody"></div>
+      </div>
+    </section>
+    <div style="margin-top: 56px">
+      <img
+        src="assets/images/content/photo-06.jpg"
+        alt="Stay Fresh Stay Confident: medicube deodorant"
+        style="width: 100%"
+      />
+    </div>
+    <section class="wrap" id="blog">
+      <h2>Blog</h2>
+      <div class="blog">
+        <div class="post rv">
+          <div class="im"><img src="assets/images/categories/skin-care.webp" alt="" /></div>
+          <div class="bt">
+            <h3>Gentle cleanser দিয়ে দিনের শুরু</h3>
+            <p>সকালে ত্বক পরিষ্কার রাখার সহজ অভ্যাস</p>
+            <button class="read" data-read="0">পুরোটা পড়ুন</button>
+          </div>
+        </div>
+        <div class="post rv">
+          <div class="im"><img src="assets/images/content/photo-07.webp" alt="" /></div>
+          <div class="bt">
+            <h3>আপনার প্রতিদিনের Skin Care</h3>
+            <p>নরম ও hydrated ত্বকের জন্য দরকারি ধাপ</p>
+            <button class="read" data-read="1">পুরোটা পড়ুন</button>
+          </div>
+        </div>
+        <div class="vc">
+          <div class="reel rv sq" data-u="https://www.facebook.com/reel/1014333191213611">
+            <button class="play" aria-label="Play video">
+              <img src="assets/images/content/photo-08.webp" alt="" /><span class="ic">▶</span>
+            </button>
+          </div>
+          <div class="bt">
+            <h3>Serum ব্যবহারের টিপস</h3>
+            <p>কোন ত্বকে কীভাবে লাগাবেন</p>
+          </div>
+        </div>
+        <div class="vc">
+          <div class="reel rv sq" data-u="https://www.facebook.com/reel/1335774122089733">
+            <button class="play" aria-label="Play video">
+              <img src="assets/images/content/photo-09.webp" alt="" /><span class="ic">▶</span>
+            </button>
+          </div>
+          <div class="bt">
+            <h3>ব্রণ ও দাগের যত্ন</h3>
+            <p>ত্বক বুঝে product বেছে নিন</p>
+          </div>
+        </div>
+      </div>
+      <div class="blog more">
+        <div class="post rv">
+          <div class="im"><img src="assets/images/content/photo-10.webp" alt="" /></div>
+          <div class="bt">
+            <h3>শীতের সেরা কালেকশন</h3>
+            <p>শুষ্ক মৌসুমে ত্বকের বাড়তি যত্ন</p>
+            <button class="read" data-read="2">পুরোটা পড়ুন</button>
+          </div>
+        </div>
+        <div class="post rv">
+          <div class="im"><img src="assets/images/content/photo-11.webp" alt="" /></div>
+          <div class="bt">
+            <h3>ছোট্ট সোনামণির কোমল ত্বকের যত্ন</h3>
+            <p>বাচ্চার জন্য আলাদা product বেছে নিন</p>
+            <button class="read" data-read="3">পুরোটা পড়ুন</button>
+          </div>
+        </div>
+      </div>
+      <div class="center"><button class="btn" id="see">See More</button></div>
+    </section>
+    <div class="trust">
+      <div class="rv"><b>Nationwide</b>সারা দেশে ডেলিভারি</div>
+      <div class="rv"><b>Cash on Delivery</b>পণ্য হাতে পেয়ে টাকা</div>
+      <a class="rv" href="#quiz"><b>Skin Advisor</b>ত্বক অনুযায়ী রুটিন</a
+      ><a class="rv" href="https://wa.me/8801742037383" target="_blank" rel="noopener"
+        ><b>WhatsApp Order</b>01742-037383</a
+      >
+    </div>
+    <footer>
+      <div class="news">
+        <h2 class="rv">নতুন অফার সবার আগে পান</h2>
+        <p class="rv">আপনার email লিখুন, WhatsApp-এ অফারের আপডেট চেয়ে নিন</p>
+        <form id="sub" class="rv">
+          <input
+            name="n"
+            type="email"
+            autocomplete="email"
+            required
+            placeholder="আপনার email"
+            aria-label="আপনার email"
+          /><button class="btn">Subscribe</button>
+        </form>
+      </div>
+      <div class="fc">
+        <div class="rv">
+          <h4>Contact us</h4>
+          <p>ilmaaselegance@gmail.com<br />01742-037383</p>
+        </div>
+        <div class="rv">
+          <h4>Address</h4>
+          <p>House 31, Road 11, Block L<br />South Banasree, Dhaka</p>
+        </div>
+        <div class="rv">
+          <h4>Order</h4>
+          <p>Website বা WhatsApp-এ<br />সারা বাংলাদেশে ডেলিভারি</p>
+        </div>
+      </div>
+      <div class="fc four">
+        <div class="rv">
+          <img class="flogo" src="assets/images/logo.webp" alt="Ilmaa's Elegance" />
+          <p>Trust in Every Product,<br />Confidence in Every Choice.</p>
+        </div>
+        <div class="rv">
+          <h4>Categories</h4>
+          <a href="#shop" data-cat="Skin Care">Skin Care</a><a href="#shop" data-cat="Hair Care">Hair Care</a
+          ><a href="#shop" data-cat="Mom & Baby">Mom &amp; Baby</a
+          ><a href="#shop" data-cat="Personal Care">Personal Care</a>
+        </div>
+        <div class="rv">
+          <h4>Quick links</h4>
+          <a href="#offer">Current Offers</a><a href="#quiz">আপনার রুটিন</a><a href="#blog">Blog</a
+          ><a href="#shop">All Products</a>
+        </div>
+        <div class="rv">
+          <h4>Follow us</h4>
+          <a href="https://www.facebook.com/bdilmaaselegance" target="_blank" rel="noopener">Facebook</a
+          ><a href="https://www.instagram.com/ilmaaselegance" target="_blank" rel="noopener">Instagram</a
+          ><a href="https://wa.me/8801742037383" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="pay">
+        <h4>Payment options</h4>
+        <div>
+          <span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="2" y="6" width="20" height="12" rx="2" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="M6 10v4M18 10v4" /></svg
+            >Cash on Delivery</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="6" y="2" width="12" height="20" rx="3" />
+              <path d="M10 18h4M9 8h6M9 12h6" /></svg
+            >bKash</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="6" y="2" width="12" height="20" rx="3" />
+              <path d="M10 18h4M9 8h6M9 12h6" /></svg
+            >Nagad</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="6" y="2" width="12" height="20" rx="3" />
+              <path d="M10 18h4M9 8h6M9 12h6" /></svg
+            >Rocket</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="6" y="2" width="12" height="20" rx="3" />
+              <path d="M10 18h4M9 8h6M9 12h6" /></svg
+            >Upay</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="2" y="5" width="20" height="14" rx="3" />
+              <path d="M2 10h20M6 15h4" /></svg
+            >VISA</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="2" y="5" width="20" height="14" rx="3" />
+              <path d="M2 10h20M6 15h4" /></svg
+            >Mastercard</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="2" y="5" width="20" height="14" rx="3" />
+              <path d="M2 10h20M6 15h4" /></svg
+            >American Express</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M3 9l9-5 9 5H3zM5 10v7M10 10v7M14 10v7M19 10v7M3 20h18" /></svg
+            >DBBL Nexus</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M3 9l9-5 9 5H3zM5 10v7M10 10v7M14 10v7M19 10v7M3 20h18" /></svg
+            >City Bank</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M3 9l9-5 9 5H3zM5 10v7M10 10v7M14 10v7M19 10v7M3 20h18" /></svg
+            >BRAC Bank</span
+          ><span class="rv"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M3 9l9-5 9 5H3zM5 10v7M10 10v7M14 10v7M19 10v7M3 20h18" /></svg
+            >EBL</span
+          >
+        </div>
+      </div>
+      <div class="copy">© 2026 Ilmaa's Elegance</div>
+    </footer>
+    <a class="wa" href="https://wa.me/8801742037383" target="_blank" rel="noopener">WhatsApp</a>
+    <div id="prog"></div>
+    <aside id="bag">
+      <button class="x" aria-label="Close">✕</button>
+      <h3>Your Bag</h3>
+      <div id="items"></div>
+      <p>
+        <b>মোট: <span id="total"></span></b> (ডেলিভারি চার্জ আলাদা)
+      </p>
+      <form id="order">
+        <input name="n" placeholder="নাম" required /><input name="t" placeholder="ফোন নম্বর" required /><input
+          name="a"
+          placeholder="ঠিকানা"
+          required
+        /><button class="btn">WhatsApp-এ অর্ডার করুন</button>
+      </form>
+    </aside>
+    <dialog id="art"></dialog>
+    <script src="assets/js/products.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/blog.js"></script>
+    <script src="assets/js/effects.js"></script>
+    <script src="assets/js/showcase.js"></script>
+    <script src="assets/js/glow-button.js"></script>
+  </body>
+</html>
